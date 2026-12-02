@@ -1,5 +1,40 @@
 {
  "config_sha256": "b0fa752f6cd849d69c67a2d68c70c497dfa1e8c829a84e7ed787f9e4bfc157d6",
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Organization profile and default community health files for CompleteTech Security.",
+   "icon_sha256": "ba37626f6fac67f48f6af6f27bb3411730ab04cd8f8c2bf592b30fb6f4c968ad",
+   "language": null,
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "CompleteTech-Security",
+   "repo": ".github",
+   "topics": [
+    "completetech",
+    "github-profile"
+   ],
+   "type": "github-profile",
+   "visibility": "public"
+  },
+  "missing": [
+   "generation:docs/images/banner.png"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "ee41edb2dc9198823b3ab7c3650980376a5f9dd7219d0b48f848cfd28991b7f6"
+   },
+   "docs/images/banner.png": {
+    "sha256": "3a615a92efbdca9ea21db8a5557e78ea59be9c5e4f3df88faef6af916909cc03"
+   },
+   "docs/images/card.svg": {
+    "exempt": "exempt:no-card"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
  "fingerprint": "7225ea68cccefa08f8c8358f5b48bc75686eb68fe57ade5def908a423c4e98ce",
  "inputs": {
   "description": "Organization profile and default community health files for CompleteTech Security.",
@@ -54,6 +89,7 @@
      "text": "Issue forms"
     }
    ],
+   "fingerprint": "7225ea68cccefa08f8c8358f5b48bc75686eb68fe57ade5def908a423c4e98ce",
    "icon_source": "repo",
    "px": [
     2560,
@@ -62,6 +98,32 @@
    "repository_id": 1438957691,
    "scale": 2,
    "sha256": "3a615a92efbdca9ea21db8a5557e78ea59be9c5e4f3df88faef6af916909cc03"
+  },
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "2a6e6bb9318587a2b5b81b239914d3ff71be5bc74818e0085bd994b9c313abd6",
+   "repository_id": 1438957691
+  }
+ },
+ "provenance": {
+  "fingerprint": "7225ea68cccefa08f8c8358f5b48bc75686eb68fe57ade5def908a423c4e98ce",
+  "first_run_at": "2026-11-30T19:58:58Z",
+  "last_changed_at": "2026-12-02T09:27:20Z",
+  "last_run_at": "2026-12-02T09:27:20Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 16,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/.github",
+   "kind": "repo"
   }
  },
  "schema": 1,
