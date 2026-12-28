@@ -20,7 +20,7 @@ We build small, single-purpose checkers that compare evidence you supply (versio
 | NetScaler CVE checkers | 10 |
 | SonicWall SMA1000 checkers | 4 |
 | Other application, dependency, and infrastructure checkers | 15 |
-| Inventory and reporting utilities ([oci-runtime-inventory](https://github.com/CompleteTech-Security/oci-runtime-inventory), [scan-results-bridge](https://github.com/CompleteTech-Security/scan-results-bridge)) | 2 |
+| Inventory and reporting utilities ([container-package-inventory](https://github.com/CompleteTech-Security/container-package-inventory), [scan-results-bridge](https://github.com/CompleteTech-Security/scan-results-bridge)) | 2 |
 
 Good places to start: [php2shell-check](https://github.com/CompleteTech-Security/php2shell-check), [node2shell-check](https://github.com/CompleteTech-Security/node2shell-check), [scan-results-bridge](https://github.com/CompleteTech-Security/scan-results-bridge).
 
@@ -120,7 +120,7 @@ Good places to start: [php2shell-check](https://github.com/CompleteTech-Security
 
 | Repository | What it is | License |
 |---|---|---|
-| [oci-runtime-inventory](https://github.com/CompleteTech-Security/oci-runtime-inventory) | Offline OCI/Docker-save and SBOM inventory with bounded parsing, digest provenance and consumer exports. No image execution, extraction or registry access. | See repository |
+| [container-package-inventory](https://github.com/CompleteTech-Security/container-package-inventory) | Offline OCI/Docker-save and SBOM inventory with bounded parsing, digest provenance and consumer exports. No image execution, extraction or registry access. | See repository |
 | [scan-results-bridge](https://github.com/CompleteTech-Security/scan-results-bridge) | Offline security-report converter to SARIF 2.1.0 and NDJSON with schema validation and preserved evidence provenance. No scanning or uploads. | See repository |
 
 </details>
@@ -130,13 +130,13 @@ Good places to start: [php2shell-check](https://github.com/CompleteTech-Security
 
 | Repository | What it is | License |
 |---|---|---|
-| [business-plan](https://github.com/CompleteTech-Security/business-plan) | Create a company-neutral business plan for an AI-enabled security and technology services practice. | See repository |
+| [business-plan-template](https://github.com/CompleteTech-Security/business-plan-template) | Create a company-neutral business plan for an AI-enabled security and technology services practice. | See repository |
 
 </details>
 
 ## Build a business with it
 
-We published our plan for turning tools like these into an AI-assisted services business, including a legal checklist and a guide for adapting it: **[Open business plan template](https://github.com/CompleteTech-Security/business-plan)**. It is a company-neutral template: use it, adapt it, and make money with it.
+We published our plan for turning tools like these into an AI-assisted services business, including a legal checklist and a guide for adapting it: **[Open business plan template](https://github.com/CompleteTech-Security/business-plan-template)**. It is a company-neutral template: use it, adapt it, and make money with it.
 
 ## Use responsibly
 
