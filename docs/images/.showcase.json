@@ -54,6 +54,7 @@
      "text": "Issue forms"
     }
    ],
+   "fingerprint": "7225ea68cccefa08f8c8358f5b48bc75686eb68fe57ade5def908a423c4e98ce",
    "icon_source": "repo",
    "px": [
     2560,
@@ -62,6 +63,11 @@
    "repository_id": 1438957691,
    "scale": 2,
    "sha256": "3a615a92efbdca9ea21db8a5557e78ea59be9c5e4f3df88faef6af916909cc03"
+  },
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "9eb2989bbf1961c96e300950ac314fe5669b4d0d357ec5e9252f9c14dc1d4e00",
+   "repository_id": 1438957691
   }
  },
  "schema": 1,
