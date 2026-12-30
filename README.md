@@ -47,6 +47,11 @@ Organization profile and default community health files for CompleteTech Securit
 
 The templates in this repository are MIT licensed (see [LICENSE](LICENSE)). CompleteTech LLC names and logos are reserved and are not licensed for reuse except to identify this project.
 
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
 <!-- showcase:footer:start -->
 <p align="center">
   <a href="https://www.complete.tech">
